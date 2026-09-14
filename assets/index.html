@@ -64,12 +64,16 @@
   </ul>
 </header>
 
-<section id="beranda" class="relative bg-cover bg-center before:absolute before:inset-0 before:bg-blue-900/69 before:content-['']" style="background-image: url('./images/building-hero-images.avif');">
+
+
+<!-- Start Hero Section -->
+<section id="beranda" class="relative bg-cover bg-center before:absolute before:inset-0 before:bg-blue-900/69 before:content-['']" style="background-image: url('./images/greenwich.jpeg');">
 
   <div class="relative max-w-6xl mx-auto px-5 py-28 text-left text-white">
 
+    <!-- Pakai font mono bg-white/10 -->
   <span data-en="Independent Private Consultant" data-id="Konsultan Swasta Independen"
-        class="inline-block bg-white/10 border border-white/30 rounded-full px-4 py-1 text-xs md:text-sm font-medium mb-5">
+        class="font-mono inline-block border bg-[#D4A017] border-white/30 rounded-full px-4 py-1 text-xs md:text-sm font-medium mb-5">
     Konsultan Swasta Independen
   </span>
 
@@ -107,7 +111,7 @@
     </svg>
     <p data-en="Devisa Global Services is an independent private immigration consulting company. We are not a government agency, embassy, immigration office, or official representative of any government institution."
        data-id="Devisa Global Services adalah perusahaan konsultan imigrasi swasta independen. Kami bukan instansi pemerintah, kedutaan, kantor imigrasi, atau perwakilan resmi dari institusi pemerintah mana pun."
-       class="text-sm font-medium text-white leading-relaxed">
+       class="font-mono text-sm font-medium font-semibold text-white leading-relaxed">
       Devisa Global Services is an independent private immigration consulting company. We are not a government agency, embassy, immigration office, or official representative of any government institution.
     </p>
   </div>
@@ -242,22 +246,41 @@
 <!-- END OF SECTION ABOUT -->
 
 
-
 <!-- START OF SECTION SERVICE -->
 <section id="layanan" class="max-w-6xl mx-auto px-5 py-20">
-  <p data-en="What We Offer" data-id="Apa yang Kami Tawarkan" class="text-sm font-semibold text-blue-600 text-center mb-2">
-    What We Offer
-  </p>
-  <h2 data-en="Our Services" data-id="Layanan Kami" class="text-2xl md:text-3xl font-bold text-center mb-12">
-    Our Services
-  </h2>
 
-  <div class="grid md:grid-cols-3 gap-8">
+  <img src="./images/globe.jpg" alt="Globe" class="absolute inset-0 w-full h-full object-cover grayscale-[70%] -z-20" />
+
+  <!-- Overlay putih biar card & teks tetap kontras -->
+  <div class="absolute inset-0 bg-white/90 -z-10"></div>
+
+  <div class="text-center mb-12 max-w-2xl mx-auto">
+    <p data-en="Our Expertise" data-id="Keahlian Kami" class="text-sm font-semibold text-blue-600 mb-2 tracking-wide uppercase">
+      Keahlian Kami
+    </p>
+    <h2 data-en="Comprehensive Consulting Services" data-id="Layanan Konsultasi Komprehensif" class="text-2xl md:text-3xl font-bold mb-4">
+      Layanan Konsultasi Komprehensif
+    </h2>
+    <p data-en="We provide administrative support and expert guidance for a wide range of immigration needs — from work visas and stay permits to worldwide visa services — with a transparent, compliant process."
+       data-id="Kami menyediakan dukungan administrasi dan saran ahli untuk berbagai kebutuhan imigrasi — mulai dari visa kerja, izin tinggal, hingga layanan visa internasional — dengan proses yang transparan dan sesuai regulasi."
+       class="font-mono text-gray-600 leading-relaxed mb-6">
+      Kami menyediakan dukungan administrasi dan saran ahli untuk berbagai kebutuhan imigrasi — mulai dari visa kerja, izin tinggal, hingga layanan visa internasional — dengan proses yang transparan dan sesuai regulasi.
+    </p>
+
+    <div class="flex flex-wrap justify-center gap-2">
+      <span data-en="Work Visa" data-id="Visa Kerja" class="text-xs font-medium bg-blue-50 text-blue-700 px-3 py-1 rounded-full">Visa Kerja</span>
+      <span data-en="Stay Permit" data-id="Izin Tinggal" class="text-xs font-medium bg-blue-50 text-blue-700 px-3 py-1 rounded-full">Izin Tinggal</span>
+      <span data-en="Tourist Visa" data-id="Visa Turis" class="text-xs font-medium bg-blue-50 text-blue-700 px-3 py-1 rounded-full">Visa Turis</span>
+      <span data-en="Document Legalization" data-id="Legalisasi Dokumen" class="text-xs font-medium bg-blue-50 text-blue-700 px-3 py-1 rounded-full">Legalisasi Dokumen</span>
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-8 items-start">
 
     <!-- Card 1 -->
-    <div class="group relative border border-gray-200 rounded-xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white">
+    <div class="group relative flex flex-col border border-gray-200 rounded-xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white">
       <div class="absolute top-0 left-8 right-8 h-1 bg-blue-600 rounded-full scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
-      
+
       <div class="w-14 h-14 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
         <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
@@ -265,10 +288,12 @@
         </svg>
       </div>
 
-      <h3 data-en="Work Permit & Stay Permit for Foreign Nationals" data-id="Izin Kerja & Izin Tinggal untuk Warga Negara Asing" class="text-lg font-semibold mb-3">Work Permit & Stay Permit for Foreign Nationals</h3>
-      <p data-en="Assistance obtaining work and stay permits for expatriate employees legally employed in Indonesia." data-id="Bantuan pengurusan izin kerja dan izin tinggal bagi tenaga kerja asing yang telah dipekerjakan secara legal di Indonesia." class="text-base text-gray-600 mb-5 leading-relaxed">Assistance obtaining work and stay permits for expatriate employees legally employed in Indonesia.</p>
-      
-      <button onclick="openServiceModal(0)" data-en="Learn More" data-id="Pelajari Lebih Lanjut" class="inline-flex items-center gap-1 text-blue-600 text-sm font-semibold hover:gap-2 transition-all">
+      <h3 data-en="Work & Stay Permits" data-id="Izin Kerja & Izin Tinggal" class="text-lg font-semibold mb-3">Izin Kerja & Izin Tinggal</h3>
+      <p data-en="We help expatriates secure legal work and stay permits to live and work in Indonesia."
+      data-id="Kami membantu tenaga kerja asing mengurus izin kerja dan izin tinggal secara legal di Indonesia."
+      class="text-base text-gray-600 mb-5 leading-relaxed">Kami membantu tenaga kerja asing mengurus izin kerja dan izin tinggal secara legal di Indonesia.</p>
+
+      <button onclick="openServiceModal(0)" data-en="Learn More" data-id="Pelajari Lebih Lanjut" class="mt-auto self-start inline-flex items-center gap-1 text-blue-600 text-sm font-semibold hover:gap-2 transition-all">
         Learn More
         <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -277,9 +302,9 @@
     </div>
 
     <!-- Card 2 -->
-    <div class="group relative border border-gray-200 rounded-xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white">
+    <div class="group relative flex flex-col border border-gray-200 rounded-xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white">
       <div class="absolute top-0 left-8 right-8 h-1 bg-blue-600 rounded-full scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
-      
+
       <div class="w-14 h-14 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
         <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
@@ -289,8 +314,8 @@
 
       <h3 data-en="Indonesian Immigration Services" data-id="Layanan Imigrasi Indonesia" class="text-lg font-semibold mb-3">Indonesian Immigration Services</h3>
       <p data-en="Comprehensive immigration services: visa applications, stay permits, extensions, exit permits, and document legalization." data-id="Layanan imigrasi lengkap: aplikasi visa, izin tinggal, perpanjangan, exit permit, dan legalisasi dokumen." class="text-base text-gray-600 mb-5 leading-relaxed">Comprehensive immigration services: visa applications, stay permits, extensions, exit permits, and document legalization.</p>
-      
-      <button onclick="openServiceModal(1)" data-en="Learn More" data-id="Pelajari Lebih Lanjut" class="inline-flex items-center gap-1 text-blue-600 text-sm font-semibold hover:gap-2 transition-all">
+
+      <button onclick="openServiceModal(1)" data-en="Learn More" data-id="Pelajari Lebih Lanjut" class="mt-auto self-start inline-flex items-center gap-1 text-blue-600 text-sm font-semibold hover:gap-2 transition-all">
         Learn More
         <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -299,9 +324,9 @@
     </div>
 
     <!-- Card 3 -->
-    <div class="group relative border border-gray-200 rounded-xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white">
+    <div class="group relative flex flex-col border border-gray-200 rounded-xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white">
       <div class="absolute top-0 left-8 right-8 h-1 bg-blue-600 rounded-full scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
-      
+
       <div class="w-14 h-14 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
         <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
@@ -311,8 +336,8 @@
 
       <h3 data-en="Worldwide Visa Services" data-id="Layanan Visa Dunia" class="text-lg font-semibold mb-3">Worldwide Visa Services</h3>
       <p data-en="Visa application assistance for destinations worldwide — tourist, business, work, student, and family visas." data-id="Bantuan pengajuan visa ke berbagai negara tujuan — wisata, bisnis, kerja, pelajar, dan keluarga." class="text-base text-gray-600 mb-5 leading-relaxed">Visa application assistance for destinations worldwide — tourist, business, work, student, and family visas.</p>
-      
-      <button onclick="openServiceModal(2)" data-en="Learn More" data-id="Pelajari Lebih Lanjut" class="inline-flex items-center gap-1 text-blue-600 text-sm font-semibold hover:gap-2 transition-all">
+
+      <button onclick="openServiceModal(2)" data-en="Learn More" data-id="Pelajari Lebih Lanjut" class="mt-auto self-start inline-flex items-center gap-1 text-blue-600 text-sm font-semibold hover:gap-2 transition-all">
         Learn More
         <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -321,10 +346,306 @@
     </div>
 
   </div>
+
 </section>
 <!-- END OF SECTION SERVICE -->
 
 
+<!-- Start section Kenapa pilih kami  -->
+
+<section id="keunggulan" class="bg-gray-100 py-20">
+  <div class="max-w-6xl mx-auto px-5">
+
+  <div class="text-center mb-14 max-w-2xl mx-auto">
+  <span data-en="DEVISA ADVANTAGES" data-id="KEUNGGULAN DEVISA" class="inline-block bg-yellow-50 text-blue-600 text-sm font-semibold tracking-wide uppercase px-4 py-1.5 rounded-full mb-4">
+    KEUNGGULAN DEVISA
+  </span>
+  <h2 data-en="Why Choose Our Consultants" data-id="Mengapa Memilih Konsultan Kami" class="text-2xl md:text-3xl font-bold">
+    Mengapa Memilih Konsultan Kami
+  </h2>
+</div>
+
+  <div class="grid md:grid-cols-3 gap-6">
+
+    <!-- Card 1: Konsultan Profesional -->
+    <div class="group text-center bg-white rounded-xl p-8 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+      <div class="w-16 h-16 mx-auto mb-5 bg-blue-50 rounded-2xl flex items-center justify-center group-hover:bg-blue-600 transition-colors duration-300">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-600 group-hover:text-white transition-colors duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+        </svg>
+      </div>
+      <h3 data-en="Professional Consultants" data-id="Konsultan Profesional" class="font-semibold text-lg mb-2">Konsultan Profesional</h3>
+      <p data-en="Handled by experienced consultants who understand Indonesian immigration regulations."
+         data-id="Ditangani oleh konsultan berpengalaman yang memahami regulasi imigrasi Indonesia."
+         class="text-sm text-gray-600 leading-relaxed">
+        Ditangani oleh konsultan berpengalaman yang memahami regulasi imigrasi Indonesia.
+      </p>
+    </div>
+
+    <!-- Card 2: Harga Transparan -->
+    <div class="group text-center bg-white rounded-xl p-8 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+      <div class="w-16 h-16 mx-auto mb-5 bg-amber-50 rounded-2xl flex items-center justify-center group-hover:bg-amber-500 transition-colors duration-300">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-amber-600 group-hover:text-white transition-colors duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 8h6m-5 0a3 3 0 110 6H9l3 3m-3-6h6m6 1a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      </div>
+      <h3 data-en="Transparent Pricing" data-id="Harga Transparan" class="font-semibold text-lg mb-2">Harga Transparan</h3>
+      <p data-en="Clear pricing with no hidden fees, explained upfront before you commit."
+         data-id="Harga jelas tanpa biaya tersembunyi, dijelaskan di awal sebelum Anda memutuskan."
+         class="text-sm text-gray-600 leading-relaxed">
+        Harga jelas tanpa biaya tersembunyi, dijelaskan di awal sebelum Anda memutuskan.
+      </p>
+    </div>
+
+    <!-- Card 3: Penanganan Aman -->
+    <div class="group text-center bg-white rounded-xl p-8 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+      <div class="w-16 h-16 mx-auto mb-5 bg-green-50 rounded-2xl flex items-center justify-center group-hover:bg-green-600 transition-colors duration-300">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-600 group-hover:text-white transition-colors duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+        </svg>
+      </div>
+      <h3 data-en="Secure Handling" data-id="Penanganan Aman" class="font-semibold text-lg mb-2">Penanganan Aman</h3>
+      <p data-en="Your documents and data are handled securely and confidentially throughout the process."
+         data-id="Dokumen dan data Anda ditangani secara aman dan rahasia selama proses berlangsung."
+         class="text-sm text-gray-600 leading-relaxed">
+        Dokumen dan data Anda ditangani secara aman dan rahasia selama proses berlangsung.
+      </p>
+    </div>
+
+  </div>
+
+  </div>
+</section>
+<!-- END section Kenapa pilih kami  -->
+
+
+<!-- Start of FAQ -->
+
+<section id="faq" class="bg-blue-50 py-20">
+  <div class="max-w-3xl mx-auto px-5">
+
+    <div class="text-center mb-10">
+      <span data-en="FAQ" data-id="PERTANYAAN UMUM" class="inline-block bg-red-50 text-blue-600 text-sm font-semibold tracking-wide uppercase px-4 py-1.5 rounded-full mb-4">
+        PERTANYAAN UMUM
+      </span>
+      <h2 data-en="Frequently Asked Questions" data-id="Ada yang Ingin Ditanyakan?" class="text-2xl md:text-3xl font-bold">
+        Ada yang Ingin Ditanyakan?
+      </h2>
+    </div>
+
+    <div class="space-y-4">
+
+      <details class="group bg-white border border-gray-200 rounded-lg p-5 hover:border-blue-200 transition-colors">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer font-medium list-none">
+          <span data-en="Are you an official government immigration office?" data-id="Apakah Anda kantor imigrasi pemerintah resmi?">
+            Apakah Anda kantor imigrasi pemerintah resmi?
+          </span>
+          <span class="shrink-0 text-blue-600 text-xl leading-none group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <p data-en="No. Devisa Global Services is a 100% independent private consulting company. We have no affiliation with any embassy, consulate, or government immigration office."
+           data-id="Tidak. Devisa Global Services adalah perusahaan konsultan swasta 100% independen. Kami tidak berafiliasi dengan kedutaan, konsulat, atau kantor imigrasi pemerintah mana pun."
+           class="text-sm text-gray-600 mt-3 leading-relaxed">
+          Tidak. Devisa Global Services adalah perusahaan konsultan swasta 100% independen. Kami tidak berafiliasi dengan kedutaan, konsulat, atau kantor imigrasi pemerintah mana pun.
+        </p>
+      </details>
+
+      <details class="group bg-white border border-gray-200 rounded-lg p-5 hover:border-blue-200 transition-colors">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer font-medium list-none">
+          <span data-en="Do you guarantee visa approval?" data-id="Apakah Anda menjamin visa disetujui?">
+            Apakah Anda menjamin visa disetujui?
+          </span>
+          <span class="shrink-0 text-blue-600 text-xl leading-none group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <p data-en="No, we do not and cannot guarantee visa approvals. The decision to approve or deny a visa rests entirely and solely with the respective government authority or embassy."
+           data-id="Tidak, kami tidak dapat dan tidak menjamin persetujuan visa. Keputusan menyetujui atau menolak visa sepenuhnya berada di tangan otoritas pemerintah atau kedutaan terkait."
+           class="text-sm text-gray-600 mt-3 leading-relaxed">
+          Tidak, kami tidak dapat dan tidak menjamin persetujuan visa. Keputusan menyetujui atau menolak visa sepenuhnya berada di tangan otoritas pemerintah atau kedutaan terkait.
+        </p>
+      </details>
+
+      <details class="group bg-white border border-gray-200 rounded-lg p-5 hover:border-blue-200 transition-colors">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer font-medium list-none">
+          <span data-en="What services do you provide exactly?" data-id="Layanan apa saja yang tepatnya Anda berikan?">
+            Layanan apa saja yang tepatnya Anda berikan?
+          </span>
+          <span class="shrink-0 text-blue-600 text-xl leading-none group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <p data-en="We provide consultation, assistance filling out forms, preparing your documents, and guidance on administrative procedures."
+           data-id="Kami memberikan konsultasi, bantuan mengisi formulir, menyusun dokumen Anda, dan bimbingan prosedur administrasi."
+           class="text-sm text-gray-600 mt-3 leading-relaxed">
+          Kami memberikan konsultasi, bantuan mengisi formulir, menyusun dokumen Anda, dan bimbingan prosedur administrasi.
+        </p>
+      </details>
+
+      <details class="group bg-white border border-gray-200 rounded-lg p-5 hover:border-blue-200 transition-colors">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer font-medium list-none">
+          <span data-en="Do you assist corporate clients?" data-id="Apakah Anda membantu klien perusahaan?">
+            Apakah Anda membantu klien perusahaan?
+          </span>
+          <span class="shrink-0 text-blue-600 text-xl leading-none group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <p data-en="Yes, we support HR departments in handling the administrative burden of relocating foreign employees."
+           data-id="Ya, kami mendukung departemen HR dalam menangani beban administrasi relokasi pekerja asing."
+           class="text-sm text-gray-600 mt-3 leading-relaxed">
+          Ya, kami mendukung departemen HR dalam menangani beban administrasi relokasi pekerja asing.
+        </p>
+      </details>
+
+      <details class="group bg-white border border-gray-200 rounded-lg p-5 hover:border-blue-200 transition-colors">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer font-medium list-none">
+          <span data-en="How much does your consultation service cost?" data-id="Berapa biaya layanan konsultasi Anda?">
+            Berapa biaya layanan konsultasi Anda?
+          </span>
+          <span class="shrink-0 text-blue-600 text-xl leading-none group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <p data-en="Our fees vary depending on the complexity of the case. We provide a transparent fee structure upfront."
+           data-id="Biaya kami bervariasi tergantung pada kompleksitas kasus. Kami memberikan struktur biaya yang transparan di awal."
+           class="text-sm text-gray-600 mt-3 leading-relaxed">
+          Biaya kami bervariasi tergantung pada kompleksitas kasus. Kami memberikan struktur biaya yang transparan di awal.
+        </p>
+      </details>
+
+    </div>
+
+  </div>
+</section>
+<!-- End of FAQ -->
+
+
+
+
+<!-- Start of CTA -->
+  <section class="relative bg-cover bg-center py-16" style="background-image: url('./images/documents.jpg');">
+  <div class="absolute inset-0 bg-blue-900/80"></div>
+
+  <div class="relative max-w-2xl mx-auto px-5 text-center">
+    <h2 data-en="Need Help With Your Documentation?" data-id="Butuh Bantuan Dengan Dokumen Anda?"
+        class="text-2xl md:text-3xl font-bold text-white mb-4">
+      Butuh Bantuan Dengan Dokumen Anda?
+    </h2>
+    <p data-en="Our consultants are ready to assist you with visa consultation, immigration documentation, and administrative support."
+       data-id="Konsultan kami siap membantu Anda dengan konsultasi visa, dokumentasi imigrasi, dan dukungan administratif."
+       class="text-blue-100 mb-8">
+      Konsultan kami siap membantu Anda dengan konsultasi visa, dokumentasi imigrasi, dan dukungan administratif.
+    </p>
+    <a href="https://wa.me/6281111167897" target="_blank"
+       data-en="Contact via WhatsApp" data-id="Hubungi via WhatsApp"
+       class="inline-block bg-white text-blue-700 px-6 py-3 rounded-full font-semibold hover:bg-blue-50">
+      Hubungi via WhatsApp
+    </a>
+  </div>
+</section>
+<!-- END of CTA -->
+
+
+
+
+
+
+
+<!-- Start of Alamat and Form -->
+<section id="kontak" class="relative bg-cover bg-center py-20" style="background-image: url('./images/email.jpg');">
+  <div class="absolute inset-0 bg-white/90"></div>
+
+  <div class="relative max-w-xl mx-auto px-5 text-center">
+    <p data-en="GET IN TOUCH" data-id="HUBUNGI KAMI" class="text-sm font-semibold tracking-wide text-blue-600 mb-2">HUBUNGI KAMI</p>
+    <h2 data-en="Ready to start your consultation?" data-id="Siap memulai konsultasi Anda?" class="text-2xl font-bold mb-10">
+      Siap memulai konsultasi Anda?
+    </h2>
+
+    <div class="space-y-6 mb-10">
+      <div>
+        <p data-en="Office Address" data-id="Alamat Kantor" class="text-sm font-semibold mb-1">Alamat Kantor</p>
+        <p class="text-sm text-gray-600">Aminta Plaza, Simatupang Street No.10 Level 5, Lot, Pd. Pinang, Kec. Kebayoran Lama, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12310</p>
+      </div>
+      <div>
+        <p data-en="WhatsApp / Phone" data-id="WhatsApp / Telepon" class="text-sm font-semibold mb-1">WhatsApp / Phone</p>
+        <p class="text-sm text-gray-600">+62 81 1116 7897</p>
+      </div>
+      <div>
+        <p data-en="Email" data-id="Email" class="text-sm font-semibold mb-1">Email</p>
+        <p class="text-sm text-gray-600">devi@devisaglobalservices.com</p>
+      </div>
+    </div>
+
+    <a href="https://wa.me/6281111167897" target="_blank"
+       data-en="Contact via WhatsApp" data-id="Hubungi via WhatsApp"
+       class="inline-block bg-blue-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-blue-700">
+      Hubungi via WhatsApp
+    </a>
+  </div>
+</section>
+<!-- End of Alamat and Form -->
+
+
+
+
+
+
+
+
+<!-- Start of footer -->
+<footer class="border-t py-16">
+  <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-4 gap-10">
+
+    <!-- KOLOM 1: LOGO -->
+    <div>
+      <img src="./images/logoheader.webp" alt="Devisa Global Services" class="h-10 w-auto mb-4">
+      <p data-en="Professional administrative assistance and consultation for your visa and immigration documentation needs."
+         data-id="Bantuan administratif dan konsultasi profesional untuk kebutuhan dokumentasi visa dan imigrasi Anda."
+         class="font-mono text-sm text-gray-799 leading-relaxed">
+        Professional administrative assistance and consultation for your visa and immigration documentation needs.
+      </p>
+    </div>
+
+
+
+
+    <!-- KOLOM 2: TAUTAN CEPAT -->
+    <div>
+      <p data-en="Quick Links" data-id="Tautan Cepat" class="font-semibold mb-4">Quick Links</p>
+      <ul class="space-y-2 text-sm text-gray-600">
+        <li><a href="#beranda" data-en="Home" data-id="Beranda" class="hover:text-blue-600">Home</a></li>
+        <li><a href="#tentang" data-en="About Us" data-id="Tentang Kami" class="hover:text-blue-600">About Us</a></li>
+        <li><a href="#faq" data-en="FAQ" data-id="FAQ" class="hover:text-blue-600">FAQ</a></li>
+        <li><a href="#kontak" data-en="Contact" data-id="Kontak" class="hover:text-blue-600">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- KOLOM 3: LAYANAN -->
+    <div>
+      <p data-en="Services" data-id="Layanan" class="font-semibold mb-4">Services</p>
+      <ul class="space-y-2 text-sm text-gray-600">
+        <li><a href="#layanan" data-en="Work Permit & Stay Permit" data-id="Izin Kerja & Izin Tinggal" class="hover:text-blue-600">Work Permit & Stay Permit</a></li>
+        <li><a href="#layanan" data-en="Indonesian Immigration Services" data-id="Layanan Imigrasi Indonesia" class="hover:text-blue-600">Indonesian Immigration Services</a></li>
+        <li><a href="#layanan" data-en="Worldwide Visa Services" data-id="Layanan Visa Dunia" class="hover:text-blue-600">Worldwide Visa Services</a></li>
+      </ul>
+    </div>
+
+    <!-- KOLOM 4: LEGAL -->
+    <div>
+      <p data-en="Legal" data-id="Legal" class="font-semibold mb-4">Legal</p>
+      <ul class="space-y-2 text-sm text-gray-600">
+        <li><a href="./legal.html#privacy" data-en="Privacy Policy" data-id="Kebijakan Privasi" class="hover:text-blue-600">Privacy Policy</a></li>
+        <li><a href="./legal.html#terms" data-en="Terms & Conditions" data-id="Syarat dan Ketentuan" class="hover:text-blue-600">Terms & Conditions</a></li>
+        <li><a href="./legal.html#disclaimer" data-en="Disclaimer" data-id="Penafian" class="hover:text-blue-600">Disclaimer</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="max-w-6xl mx-auto px-5 mt-12 pt-8 border-t">
+    <p data-en="Devisa Global Services is an independent private immigration consulting company. We are NOT affiliated with any government agency, embassy, consulate, or immigration office. We do not issue visas or make immigration decisions."
+       data-id="Devisa Global Services adalah perusahaan konsultan imigrasi swasta independen. Kami TIDAK berafiliasi dengan instansi pemerintah, kedutaan, konsulat, atau kantor imigrasi mana pun. Kami tidak menerbitkan visa atau membuat keputusan imigrasi."
+       class="text-xs text-gray-400 leading-relaxed mb-3">
+      Devisa Global Services is an independent private immigration consulting company. We are NOT affiliated with any government agency, embassy, consulate, or immigration office. We do not issue visas or make immigration decisions.
+    </p>
+    <p class="text-xs text-gray-400">NOMOR INDUK BERUSAHA: 2710230054686</p>
+    <p class="text-xs text-gray-400 mt-2">© 2026 Devisa Global Services. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- End of Footer -->
 
 
 
