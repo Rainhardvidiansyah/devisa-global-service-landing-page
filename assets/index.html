@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" id="htmlRoot">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devisa Global Services</title>
+<link href="./style.css" rel="stylesheet">
+</head>
+<body class="font-sans text-gray-800">
+
+<header class="sticky top-0 bg-white shadow-sm z-50">
+  <nav class="max-w-6xl mx-auto flex items-center justify-between px-5 py-4">
+
+    <a href="#beranda" class="flex items-center gap-2">
+  <img src="./images/logoheader.webp" alt="Devisa Global Services" class="h-9 w-auto">
+  <!-- <span class="font-bold text-xl text-blue-700">Devisa Global</span> -->
+    </a>
+
+
+    <ul class="hidden md:flex gap-8 text-sm font-medium">
+      <li><a href="#beranda" data-en="Home" data-id="Beranda" class="hover:text-blue-600">Home</a></li>
+      <li><a href="#layanan" data-en="Services" data-id="Layanan" class="hover:text-blue-600">Services</a></li>
+      <li><a href="#tentang" data-en="About" data-id="Tentang" class="hover:text-blue-600">About</a></li>
+      <li><a href="#faq" data-en="FAQ" data-id="FAQ" class="hover:text-blue-600">FAQ</a></li>
+      <li><a href="#kontak" data-en="Contact" data-id="Kontak" class="hover:text-blue-600">Contact</a></li>
+    </ul>
+
+    <div class="hidden md:flex items-center gap-3">
+      <button id="langToggle" class="border rounded px-3 py-1.5 text-sm font-medium hover:bg-gray-50">
+        ID
+      </button>
+      <a href="https://wa.me/6281111167897" target="_blank"
+        data-en="Free Consultation" data-id="Konsultasi Gratis"
+        class="bg-[#800000] text-white px-4 py-2 rounded-full text-sm font-semibold hover:bg-[#5E1717]">
+        Free Consultation
+</a>
+    </div>
+
+    <button class="md:hidden flex flex-col gap-1.5 p-2" id="hamburgerBtn" aria-label="Menu" aria-expanded="false" aria-controls="navMenu">
+      <span class="w-6 h-0.5 bg-gray-800"></span>
+      <span class="w-6 h-0.5 bg-gray-800"></span>
+      <span class="w-6 h-0.5 bg-gray-800"></span>
+    </button>
+  </nav>
+
+  <ul id="navMenu" class="md:hidden hidden flex-col border-t bg-white">
+    <li class="border-b"><a href="#beranda" data-en="Home" data-id="Beranda" class="block px-5 py-3">Home</a></li>
+    <li class="border-b"><a href="#layanan" data-en="Services" data-id="Layanan" class="block px-5 py-3">Services</a></li>
+    <li class="border-b"><a href="#tentang" data-en="About" data-id="Tentang" class="block px-5 py-3">About</a></li>
+    <li class="border-b"><a href="#faq" data-en="FAQ" data-id="FAQ" class="block px-5 py-3">FAQ</a></li>
+    <li class="border-b"><a href="#kontak" data-en="Contact" data-id="Kontak" class="block px-5 py-3">Contact</a></li>
+    <li class="px-5 py-3">
+      <a href="https://wa.me/6281111167897" target="_blank"
+         data-en="Free Consultation" data-id="Konsultasi Gratis"
+         class="bg-[#800000] block text-center bg-white-600 text-white px-4 py-2 rounded text-sm font-semibold">
+        Free Consultation
+      </a>
+    </li>
+    <li class="px-5 py-3">
+      <button id="langToggleMobile" class="w-full border rounded px-3 py-2 text-sm font-medium">
+        Switch to Bahasa Indonesia
+      </button>
+    </li>
+  </ul>
+</header>
+
+<section id="beranda" class="relative bg-cover bg-center before:absolute before:inset-0 before:bg-blue-900/69 before:content-['']" style="background-image: url('./images/building-hero-images.avif');">
+
+  <div class="relative max-w-6xl mx-auto px-5 py-28 text-left text-white">
+
+  <span data-en="Independent Private Consultant" data-id="Konsultan Swasta Independen"
+        class="inline-block bg-white/10 border border-white/30 rounded-full px-4 py-1 text-xs md:text-sm font-medium mb-5">
+    Konsultan Swasta Independen
+  </span>
+
+  <h1 data-en="Your Trusted Partner for Indonesian Visa & Work Permits"
+      data-id="Mitra Terpercaya untuk Visa & Izin Kerja Indonesia"
+      class="text-3xl md:text-5xl font-bold mb-5 max-w-2xl">
+    Your Trusted Partner for Indonesian Visa & Work Permits
+  </h1>
+
+  <p data-en="Fast, legal, and hassle-free immigration services for individuals and businesses."
+     data-id="Layanan imigrasi yang cepat, legal, dan tanpa ribet untuk individu maupun perusahaan."
+     class="text-blue-100 mb-8 max-w-xl">
+    Fast, legal, and hassle-free immigration services for individuals and businesses.
+  </p>
+
+
+  <div class="flex flex-wrap gap-8">
+  <a href="https://wa.me/6281111167897" target="_blank"
+     data-en="Free Consultation" data-id="Konsultasi Gratis"
+     class="inline-block bg-[#D4A017] text-red-950 px-8 py-4 rounded-full text-base font-semibold hover:bg-[#B8890F] transition">
+    Free Consultation
+  </a>
+
+  <a href="#layanan"
+     data-en="Explore Service" data-id="Lihat Layanan"
+     class="inline-block border-2 border-white text-white px-8 py-4 rounded-full text-base font-semibold hover:bg-white hover:text-red-900 transition">
+    Explore Service
+  </a>
+</div>
+
+  <div class="flex items-start gap-2 mt-20 max-w-xl bg-white/10 border border-white/20 rounded-2xl px-5 py-4">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-200 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+    </svg>
+    <p data-en="Devisa Global Services is an independent private immigration consulting company. We are not a government agency, embassy, immigration office, or official representative of any government institution."
+       data-id="Devisa Global Services adalah perusahaan konsultan imigrasi swasta independen. Kami bukan instansi pemerintah, kedutaan, kantor imigrasi, atau perwakilan resmi dari institusi pemerintah mana pun."
+       class="text-sm font-medium text-white leading-relaxed">
+      Devisa Global Services is an independent private immigration consulting company. We are not a government agency, embassy, immigration office, or official representative of any government institution.
+    </p>
+  </div>
+</div>
+</section>
+
+
+<!-- TRUSTED BY SECTION -->
+ <section id="trust" class="bg-gray-50 py-10 overflow-hidden">
+  <div class="max-w-6xl mx-auto px-5 flex flex-col md:flex-row items-center justify-between gap-4 mb-6">
+    <p data-en="TRUSTED BY INDIVIDUALS & COMPANIES" data-id="DIPERCAYA OLEH INDIVIDU & PERUSAHAAN"
+       class="text-sm font-semibold tracking-wide text-gray-500 mb-2">
+      TRUSTED BY INDIVIDUALS & COMPANIES
+    </p>
+
+    <div class="flex items-center gap-1">
+      <span class="text-yellow-400 text-lg">★★★★★</span>
+      <span data-en="5.0 Google Reviews" data-id="5.0 Ulasan Google" class="text-sm text-gray-600 font-medium">
+        5.0 Google Reviews
+      </span>
+    </div>
+  </div>
+
+  <div class="relative w-full">
+    <div class="flex gap-16 animate-marquee whitespace-nowrap">
+      <img src="./images/client-logo-1.png" alt="Client 1" class="h-10 w-auto opacity-70">
+      <img src="./images/client-logo-2.png" alt="Client 2" class="h-10 w-auto opacity-70">
+      <img src="./images/client-logo-3.png" alt="Client 3" class="h-10 w-auto opacity-70">
+      <img src="./images/client-logo-4.png" alt="Client 4" class="h-10 w-auto opacity-70">
+      <!-- duplikat set logo di bawah ini supaya loop-nya mulus (seamless) -->
+      <img src="./images/client-logo-1.png" alt="Client 1" class="h-10 w-auto opacity-70">
+      <img src="./images/client-logo-2.png" alt="Client 2" class="h-10 w-auto opacity-70">
+      <img src="./images/client-logo-3.png" alt="Client 3" class="h-10 w-auto opacity-70">
+      <img src="./images/client-logo-4.png" alt="Client 4" class="h-10 w-auto opacity-70">
+    </div>
+  </div>
+</section>
+<!-- END OF SECTION TRUSTED BY -->
+
+
+
+
+<!-- START OF SECTION ABOUT -->
+<section id="tentang" class="bg-gray-100 py-20">
+  <div class="max-w-6xl mx-auto px-5">
+
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+
+      <!-- KIRI: teks -->
+      <div>
+        <p data-en="Who We Are" data-id="Tentang Kami" class="text-sm font-semibold text-blue-600 mb-2">
+          Who We Are
+        </p>
+        <h2 data-en="Your Trusted Partner for Immigration to Indonesia & Worldwide Visa Assistance"
+            data-id="Mitra Terpercaya untuk Imigrasi ke Indonesia & Bantuan Visa Dunia"
+            class="text-3xl md:text-4xl font-bold mb-6">
+            Your Trusted Partner for Immigration to Indonesia & Worldwide Visa Assistance
+        </h2>
+
+        <p data-en="Devisa Global Services is a privately owned immigration consulting company specializing in Indonesia immigration services for individuals, expatriates, families, and businesses. We also provide visa consultation and document assistance for destinations worldwide, helping clients prepare applications accurately and efficiently."
+        data-id="Devisa Global Services adalah perusahaan konsultan imigrasi swasta yang berfokus pada layanan imigrasi Indonesia untuk individu, ekspatriat, keluarga, dan perusahaan. Kami juga menyediakan konsultasi visa dan bantuan dokumen untuk berbagai negara tujuan di seluruh dunia."
+        class="text-gray-600 mt-4 mb-8 leading-loose">
+        Devisa Global Services is a privately owned immigration consulting company specializing in Indonesia immigration services for individuals, expatriates, families, and businesses. We also provide visa consultation and document assistance for destinations worldwide, helping clients prepare applications accurately and efficiently.
+        </p>
+
+        <div class="flex items-start gap-3 bg-amber-50 border border-amber-300 rounded-lg px-4 py-3 mt-9">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-amber-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
+          </svg>
+        <p data-en="We are not a government agency and have no affiliation with embassies or immigration offices. We do not issue visas or make immigration decisions."
+        data-id="Kami bukan instansi pemerintah dan tidak berafiliasi dengan kedutaan atau kantor imigrasi mana pun. Kami tidak menerbitkan visa atau membuat keputusan imigrasi."
+        class="text-sm text-amber-800 leading-relaxed font-medium">
+        We are not a government agency and have no affiliation with embassies or immigration offices. We do not issue visas or make immigration decisions.
+      </p>
+        </div>
+      </div>
+
+      
+    
+      <!-- KANAN: stats -->
+      <div class="relative isolate">
+      
+      <!-- Kotak belakang (menjorok ke atas) -->
+      <div class="absolute -top-4 -right-4 w-full h-full bg-gray-200 rounded-2xl -z-10"></div>
+
+      <!-- Kotak utama -->
+      <div class="relative border border-gray-200 rounded-2xl p-6 bg-white shadow-sm">
+        <div class="grid grid-cols-3 gap-4">
+
+          <!-- Clients Assisted -->
+          <div class="text-center border rounded-lg p-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-700 mx-auto mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M17 20h5v-2a4 4 0 00-3-3.87M9 20H4v-2a4 4 0 013-3.87m5-5.13a4 4 0 100-8 4 4 0 000 8zm6 3a4 4 0 100-8 4 4 0 000 8z" />
+            </svg>
+            <p class="text-3xl font-bold text-blue-700" data-count="500">0</p>
+            <p data-en="Clients Assisted" data-id="Klien Terbantu" class="text-xs text-gray-500 mt-1">Clients Assisted</p>
+          </div>
+
+          <!-- Corporate Partners -->
+          <div class="text-center border rounded-lg p-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-700 mx-auto mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M3 21h18M5 21V7l8-4v18M13 21V11l6 3v7M9 9h.01M9 12h.01M9 15h.01" />
+            </svg>
+            <p class="text-3xl font-bold text-blue-700" data-count="50">0</p>
+            <p data-en="Corporate Partners" data-id="Mitra Perusahaan" class="text-xs text-gray-500 mt-1">Corporate Partners</p>
+          </div>
+
+          <!-- Documents Processed -->
+          <div class="text-center border rounded-lg p-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-700 mx-auto mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            <p class="text-3xl font-bold text-blue-700" data-count="1000">0+</p>
+            <p data-en="Documents Processed" data-id="Dokumen Diproses" class="text-xs text-gray-500 mt-1">Documents Processed</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+      <!-- ENd of Kanan stats -->
+
+    </div>
+
+  </div>
+</section>
+<!-- END OF SECTION ABOUT -->
+
+
+
+<!-- START OF SECTION SERVICE -->
+<section id="layanan" class="max-w-6xl mx-auto px-5 py-20">
+  <p data-en="What We Offer" data-id="Apa yang Kami Tawarkan" class="text-sm font-semibold text-blue-600 text-center mb-2">
+    What We Offer
+  </p>
+  <h2 data-en="Our Services" data-id="Layanan Kami" class="text-2xl md:text-3xl font-bold text-center mb-12">
+    Our Services
+  </h2>
+
+  <div class="grid md:grid-cols-3 gap-8">
+
+    <!-- Card 1 -->
+    <div class="group relative border border-gray-200 rounded-xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white">
+      <div class="absolute top-0 left-8 right-8 h-1 bg-blue-600 rounded-full scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+      
+      <div class="w-14 h-14 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+            d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+        </svg>
+      </div>
+
+      <h3 data-en="Work Permit & Stay Permit for Foreign Nationals" data-id="Izin Kerja & Izin Tinggal untuk Warga Negara Asing" class="text-lg font-semibold mb-3">Work Permit & Stay Permit for Foreign Nationals</h3>
+      <p data-en="Assistance obtaining work and stay permits for expatriate employees legally employed in Indonesia." data-id="Bantuan pengurusan izin kerja dan izin tinggal bagi tenaga kerja asing yang telah dipekerjakan secara legal di Indonesia." class="text-base text-gray-600 mb-5 leading-relaxed">Assistance obtaining work and stay permits for expatriate employees legally employed in Indonesia.</p>
+      
+      <button onclick="openServiceModal(0)" data-en="Learn More" data-id="Pelajari Lebih Lanjut" class="inline-flex items-center gap-1 text-blue-600 text-sm font-semibold hover:gap-2 transition-all">
+        Learn More
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="group relative border border-gray-200 rounded-xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white">
+      <div class="absolute top-0 left-8 right-8 h-1 bg-blue-600 rounded-full scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+      
+      <div class="w-14 h-14 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+        </svg>
+      </div>
+
+      <h3 data-en="Indonesian Immigration Services" data-id="Layanan Imigrasi Indonesia" class="text-lg font-semibold mb-3">Indonesian Immigration Services</h3>
+      <p data-en="Comprehensive immigration services: visa applications, stay permits, extensions, exit permits, and document legalization." data-id="Layanan imigrasi lengkap: aplikasi visa, izin tinggal, perpanjangan, exit permit, dan legalisasi dokumen." class="text-base text-gray-600 mb-5 leading-relaxed">Comprehensive immigration services: visa applications, stay permits, extensions, exit permits, and document legalization.</p>
+      
+      <button onclick="openServiceModal(1)" data-en="Learn More" data-id="Pelajari Lebih Lanjut" class="inline-flex items-center gap-1 text-blue-600 text-sm font-semibold hover:gap-2 transition-all">
+        Learn More
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="group relative border border-gray-200 rounded-xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white">
+      <div class="absolute top-0 left-8 right-8 h-1 bg-blue-600 rounded-full scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+      
+      <div class="w-14 h-14 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+            d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      </div>
+
+      <h3 data-en="Worldwide Visa Services" data-id="Layanan Visa Dunia" class="text-lg font-semibold mb-3">Worldwide Visa Services</h3>
+      <p data-en="Visa application assistance for destinations worldwide — tourist, business, work, student, and family visas." data-id="Bantuan pengajuan visa ke berbagai negara tujuan — wisata, bisnis, kerja, pelajar, dan keluarga." class="text-base text-gray-600 mb-5 leading-relaxed">Visa application assistance for destinations worldwide — tourist, business, work, student, and family visas.</p>
+      
+      <button onclick="openServiceModal(2)" data-en="Learn More" data-id="Pelajari Lebih Lanjut" class="inline-flex items-center gap-1 text-blue-600 text-sm font-semibold hover:gap-2 transition-all">
+        Learn More
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+        </svg>
+      </button>
+    </div>
+
+  </div>
+</section>
+<!-- END OF SECTION SERVICE -->
+
+
+
+
+
+
+<div id="serviceModal" class="hidden fixed inset-0 bg-black/50 z-50 flex items-center justify-center px-5">
+  <div class="bg-white rounded-lg max-w-md w-full p-6 relative">
+    <button onclick="closeServiceModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 text-xl">
+      &times;
+    </button>
+    <h3 id="modalTitle" class="text-xl font-bold mb-3"></h3>
+    <p id="modalDesc" class="text-gray-600 mb-4"></p>
+    <p data-en="Requirements" data-id="Persyaratan" class="text-sm font-semibold mb-2">Requirements</p>
+    <ul id="modalRequirements" class="list-disc list-inside text-sm text-gray-600 space-y-1"></ul>
+  </div>
+</div>
+<script src="./index.js"></script>
+</body>
+</html>
