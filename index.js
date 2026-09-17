@@ -23,9 +23,14 @@ function applyLanguage(lang) {
 
   htmlRoot.setAttribute('lang', lang);
   langToggle.textContent = lang === 'en' ? 'ID' : 'EN';
-  langToggleMobile.textContent = lang === 'en'
-    ? 'Switch to Bahasa Indonesia'
-    : 'Switch to English';
+  
+  // langToggleMobile.textContent = lang === 'en'
+  //   ? 'Switch to Bahasa Indonesia'
+  //   : 'Switch to English';
+
+  document.getElementById('langToggleMobileText').textContent = lang === 'en'
+  ? 'Switch to Bahasa Indonesia'
+  : 'Switch to English';
 
   localStorage.setItem('preferredLang', lang);
 }
