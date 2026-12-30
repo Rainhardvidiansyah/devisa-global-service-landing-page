@@ -25,7 +25,10 @@
   #beranda a,
   #beranda button,
   #masalah a,
-  #layanan button {
+  #layanan button,
+  #faq summary,
+  #faq summary span,
+  #contact a {
     transition: none;
   }
 }
