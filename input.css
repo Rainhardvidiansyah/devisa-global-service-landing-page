@@ -23,7 +23,9 @@
   }
 
   #beranda a,
-  #beranda button {
+  #beranda button,
+  #masalah a,
+  #layanan button {
     transition: none;
   }
 }
