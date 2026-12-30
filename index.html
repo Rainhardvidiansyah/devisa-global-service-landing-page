@@ -53,13 +53,6 @@
       display: none !important;
     }
   }
-@keyframes marqueeDisclaimer {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
-  }
-  .animate-marquee-disclaimer {
-    animation: marqueeDisclaimer 25s linear infinite;
-  }
 </style>
 
 
@@ -133,68 +126,141 @@
 <!-- End of HEADER -->
 
 
-i<!-- Start Hero Section -->
-<section id="beranda" class="relative bg-cover bg-center before:absolute before:inset-0 before:bg-red-900/69 before:content-['']" style="background-image: url('/assets/images/greenwich.jpeg');">
+<!-- Start Hero Section -->
+<section id="beranda" class="relative overflow-hidden bg-[#2A0205] text-white">
 
-  <div class="relative max-w-6xl mx-auto px-5 py-28 text-left text-white">
+  <img src="/assets/images/greenwich.jpeg"
+       alt=""
+       width="1600"
+       height="1068"
+       fetchpriority="high"
+       decoding="async"
+       class="absolute inset-0 h-full w-full object-cover object-center pointer-events-none select-none">
 
-    <div class="grid md:grid-cols-3 gap-12 items-center">
+  <div aria-hidden="true"
+       class="absolute inset-0 bg-gradient-to-b from-[#2A0205]/92 via-[#4A0409]/88 to-[#2A0205]/94 lg:bg-[linear-gradient(100deg,rgba(42,2,5,0.95)_0%,rgba(74,4,9,0.88)_56%,rgba(42,2,5,0.82)_100%)] pointer-events-none"></div>
 
-      <!-- KOLOM KIRI: KONTEN TEKS (2/3 lebar) -->
-      <div class="md:col-span-2">
+  <div class="relative max-w-6xl mx-auto px-5 pt-12 pb-10 sm:pt-16 sm:pb-12 md:pt-20 md:pb-14 lg:pt-24 lg:pb-16">
 
-        <span data-en="Independent Private Consultant" data-id="Konsultan Swasta Independen"
-              class="font-mono inline-block border bg-[#FFD700] border-white/30 rounded-full px-4 py-1 text-xs md:text-sm font-medium mb-5 text-red-600">
-          Konsultan Swasta Independen
-        </span>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 lg:items-end">
 
-        <h1 data-en="Our Legal Right to Live and Work in Indonesia, Sorted"
-            data-id="Urusan Hak Legal Anda untuk Tinggal dan Bekerja di Indonesia, Kami Bantu Selesaikan."
-            class="text-3xl md:text-5xl font-bold mb-5 max-w-2xl">
-          Our Legal Right to Live and Work in Indonesia, Sorted
+      <!-- Main focal column -->
+      <div class="lg:col-span-7 min-w-0">
+
+        <h1 data-en="Your Legal Right to Live and Work in Indonesia, Handled"
+            data-id="Hak Legal Anda untuk Tinggal dan Bekerja di Indonesia, Kami Urus"
+            class="text-[clamp(1.95rem,4.3vw,3.3rem)] font-bold leading-[1.12] tracking-tight text-white max-w-[18ch] mb-5">
+          Your Legal Right to Live and Work in Indonesia, Handled
         </h1>
 
-        <p data-en="We manage immigration documentation for companies and individuals in Indonesia, and visa applications for destinations worldwide. One Stop service visa immigration assistance."
-          data-id="Kami mengurus dokumen imigrasi untuk perusahaan dan individu di Indonesia, serta pengajuan visa ke berbagai negara di seluruh dunia. Layanan bantuan visa dan imigrasi satu pintu."
-          class="text-red-100 mb-8 max-w-xl">
-          We manage immigration documentation for companies and individuals in Indonesia, and visa applications for destinations worldwide. One Stop service visa immigration assistance.
+        <p data-en="Devisa Global Services is an independent private consultant managing immigration documents for companies and individuals in Indonesia, and visa applications for destinations worldwide."
+           data-id="Devisa Global Services adalah konsultan swasta independen yang mengurus dokumen imigrasi untuk perusahaan dan individu di Indonesia, serta pengajuan visa ke berbagai negara tujuan."
+           class="text-base md:text-lg leading-relaxed text-[#F5E6E7] max-w-[56ch] mb-8">
+          Devisa Global Services is an independent private consultant managing immigration documents for companies and individuals in Indonesia, and visa applications for destinations worldwide.
         </p>
 
-        <div class="flex flex-wrap gap-8">
-          <a href="https://wa.me/6281111167897" target="_blank"
-             data-en="Free Consultation" data-id="Konsultasi Gratis"
-             class="inline-block bg-[#FFD700] text-red-950 px-8 py-4 rounded-full text-base font-semibold hover:bg-[#B8890F] transition">
-            Free Consultation
+        <div class="flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:gap-4">
+          <a href="https://wa.me/6281111167897"
+             target="_blank"
+             rel="noopener noreferrer"
+             data-en="Free WhatsApp Consultation"
+             data-id="Konsultasi Gratis via WhatsApp"
+             class="inline-flex items-center justify-center min-h-[44px] bg-[#E5B943] text-[#2A0205] px-6 py-3 rounded-md text-sm md:text-base font-semibold transition-colors hover:bg-[#F5D77A] active:bg-[#C9A234] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5D77A]">
+            Free WhatsApp Consultation
           </a>
 
           <a href="#layanan"
-             data-en="Explore Service" data-id="Lihat Layanan"
-             class="inline-block border-2 border-white text-white px-8 py-4 rounded-full text-base font-semibold hover:bg-white hover:text-red-900 transition">
-            Explore Service
+             data-en="View Services"
+             data-id="Lihat Layanan"
+             class="inline-flex items-center justify-center min-h-[44px] border border-white/85 text-white px-6 py-3 rounded-md text-sm md:text-base font-semibold transition-colors hover:bg-white hover:text-[#2A0205] active:bg-stone-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+            View Services
           </a>
         </div>
 
       </div>
 
-      <!-- KOLOM KANAN (kosong, disembunyikan di bawah lg) -->
-      <div class="hidden lg:flex lg:justify-end"></div>
+      <!-- Scope index column (real services, linked to #layanan) -->
+      <aside aria-labelledby="heroScopeHeading" class="lg:col-span-5 min-w-0">
+        <p id="heroScopeHeading"
+           data-en="Core practice areas"
+           data-id="Cakupan layanan utama"
+           class="text-sm font-semibold text-[#F5D77A] mb-3">
+          Core practice areas
+        </p>
+
+        <ul class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-1 gap-x-6 border-b border-white/25">
+          <li class="border-t border-white/25">
+            <a href="#layanan"
+               class="group flex items-start gap-3 py-3.5 min-h-[44px] rounded-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5D77A]">
+              <span class="text-xs font-semibold tabular-nums text-[#F5D77A] pt-1 shrink-0">01</span>
+              <span class="min-w-0">
+                <span data-en="Work &amp; Stay Permits"
+                      data-id="Izin Kerja &amp; Izin Tinggal"
+                      class="block text-sm font-semibold text-white group-hover:text-[#F5D77A] transition-colors">
+                  Work &amp; Stay Permits
+                </span>
+                <span data-en="For companies hiring foreign nationals in Indonesia."
+                      data-id="Untuk perusahaan yang mempekerjakan WNA di Indonesia."
+                      class="block text-xs leading-relaxed text-[#E7D4D5] mt-0.5">
+                  For companies hiring foreign nationals in Indonesia.
+                </span>
+              </span>
+            </a>
+          </li>
+
+          <li class="border-t border-white/25">
+            <a href="#layanan"
+               class="group flex items-start gap-3 py-3.5 min-h-[44px] rounded-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5D77A]">
+              <span class="text-xs font-semibold tabular-nums text-[#F5D77A] pt-1 shrink-0">02</span>
+              <span class="min-w-0">
+                <span data-en="Indonesian Immigration"
+                      data-id="Imigrasi Indonesia"
+                      class="block text-sm font-semibold text-white group-hover:text-[#F5D77A] transition-colors">
+                  Indonesian Immigration
+                </span>
+                <span data-en="Visas, extensions, exit permits, and document legalization."
+                      data-id="Visa, perpanjangan, exit permit, dan legalisasi dokumen."
+                      class="block text-xs leading-relaxed text-[#E7D4D5] mt-0.5">
+                  Visas, extensions, exit permits, and document legalization.
+                </span>
+              </span>
+            </a>
+          </li>
+
+          <li class="border-t border-white/25">
+            <a href="#layanan"
+               class="group flex items-start gap-3 py-3.5 min-h-[44px] rounded-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5D77A]">
+              <span class="text-xs font-semibold tabular-nums text-[#F5D77A] pt-1 shrink-0">03</span>
+              <span class="min-w-0">
+                <span data-en="Worldwide Visas"
+                      data-id="Visa Dunia"
+                      class="block text-sm font-semibold text-white group-hover:text-[#F5D77A] transition-colors">
+                  Worldwide Visas
+                </span>
+                <span data-en="Tourist, business, work, student, and family visas."
+                      data-id="Visa wisata, bisnis, kerja, pelajar, dan keluarga."
+                      class="block text-xs leading-relaxed text-[#E7D4D5] mt-0.5">
+                  Tourist, business, work, student, and family visas.
+                </span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </aside>
 
     </div>
 
-    <!-- DISCLAIMER (marquee, full width) -->
-    <div class="mt-20 w-full overflow-hidden">
-      <div class="flex gap-3 whitespace-nowrap animate-marquee-disclaimer">
-        <p data-en="Devisa Global Services is an independent private immigration consulting company. We are NOT affiliated with any government agency, embassy, consulate, or immigration office. We do not issue visas or make immigration decisions."
-           data-id="Devisa Global Services adalah perusahaan konsultan imigrasi swasta independen. Kami TIDAK berafiliasi dengan instansi pemerintah, kedutaan, konsulat, atau kantor imigrasi mana pun. Kami tidak menerbitkan visa atau membuat keputusan imigrasi."
-           class="text-sm font-semibold text-stone-100 leading-relaxed">
-          Devisa Global Services adalah perusahaan konsultan imigrasi swasta independen. Kami TIDAK berafiliasi dengan instansi pemerintah, kedutaan, konsulat, atau kantor imigrasi mana pun. Kami tidak menerbitkan visa atau membuat keputusan imigrasi.
-        </p>
-      </div>
+    <!-- Static independence disclosure -->
+    <div class="mt-10 md:mt-14 pt-5 border-t border-white/20">
+      <p data-en="Independent private practice notice: Devisa Global Services is not affiliated with any government agency, embassy, consulate, or immigration office. We do not issue visas or make immigration decisions."
+         data-id="Pemberitahuan independensi: Devisa Global Services bukan bagian dari instansi pemerintah, kedutaan, konsulat, atau kantor imigrasi mana pun. Kami tidak menerbitkan visa maupun menentukan keputusan imigrasi."
+         class="text-xs md:text-sm font-medium text-[#F3ECEC] leading-relaxed max-w-4xl">
+        Independent private practice notice: Devisa Global Services is not affiliated with any government agency, embassy, consulate, or immigration office. We do not issue visas or make immigration decisions.
+      </p>
     </div>
 
   </div>
 </section>
-
 <!-- End Hero Section -->
 
 
